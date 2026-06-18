@@ -6,7 +6,7 @@ A retail banking data analysis project using Excel and Tableau to isolate a $2.5
 👉 **[Open my Tableau Dashboard here](https://public.tableau.com/views/CreditCardChurnAnalytics/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ## 📊 Quick Dashboard Look
-![Credit Card Dashboard](dashboard_screenshot.png)
+![Credit Card Dashboard](https://github.com/Caustin0713/credit-card-attrition-analysis/blob/main/credit%20card%20customer%20attrition.png)
 
 ## What this project is about
 This project looks into a common problem for retail banks: credit card customer churn. When cardholders close their accounts, the bank loses steady transaction revenue and has to spend more money trying to acquire new customers. I took a raw dataset of over 10,000 banking customer profiles to find out what spending behaviors show a customer is about to leave, and which specific customer groups are doing it the most.
